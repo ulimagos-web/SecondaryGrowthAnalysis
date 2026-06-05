@@ -133,8 +133,7 @@ fig.text(0.25, 0.01, textstr, transform=fig.transFigure, fontsize=11,
          verticalalignment='bottom', ha='center', bbox=props, weight='bold')
 
 # Add method comparison
-comparison_text = '''EMD: Data-driven, adaptive
-VMD: Model-based, optimal'''
+comparison_text = '''EMD: Data-driven, adaptive VMD: Model-based, optimal'''
 props2 = dict(boxstyle='round,pad=0.3', facecolor='lightyellow', alpha=0.9)
 fig.text(0.75, 0.01, comparison_text, transform=fig.transFigure, fontsize=9,
          verticalalignment='bottom', ha='center', bbox=props2)

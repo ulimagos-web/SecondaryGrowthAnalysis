@@ -21,7 +21,7 @@ data_clima_master = pd.read_csv(path_clima)
 
 # 2. FUNCIÓN ASHRAE
 def calcular_VPD_completo(T, RH):
-    Tk = T + 273.15
+    Tk = T + 273.150000000
     phi = RH / 100
     A_low = [-5.6745359E03, 6.3925247E00, -9.6778430E-03, 6.2215701E-07, 2.0747825E-09, -9.4840240E-13, 4.1635019E00]
     A_high = [-5.8002206E03, 1.3914993E0, -4.8640239E-02, 4.1764768E-05, -1.4452093E-08, 0.0, 6.5459673E0]
