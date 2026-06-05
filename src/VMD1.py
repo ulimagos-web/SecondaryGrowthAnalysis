@@ -16,7 +16,7 @@ cello = 0.5 * np.sin(2 * np.pi * 30 * t)     # 🎻 Cello: Smooth middle tones
 piccolo = 0.3 * np.sin(2 * np.pi * 90 * t)   # 🎺 Piccolo: Crystal clear highs
 
 # Add some studio ambiance (realistic noise)
-noise = np.random.normal(0, 0.1, len(t))
+noise = np.random.normal(0, 0.1, len(t))  #tulioso
 
 # The final mixed recording
 signal = bass + cello + piccolo + noise
